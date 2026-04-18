@@ -1,0 +1,241 @@
+*{
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+body{
+  margin: 8px;
+  background-repeat: no-repeat;
+  font-family: 'Proxima Bold';
+ background-size: cover;
+  background-image: url(./112051118_stretchedcanvas.jpg);
+
+}
+.container{
+max-width: 1200px;
+margin: 0 auto;
+}
+.img_menu{
+  padding-top: 160px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+}
+.img_menu img{
+  border: 5px solid #fff;
+    box-shadow: 2px 2px #000;
+  border-radius: 50%;
+}
+.img_text{
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #66CCFF;
+  text-shadow: 1px 1px #000;
+  padding-top: 13px;
+  padding-bottom: 15px;
+}
+.tixt{
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #fff;
+   text-shadow: 1px 1px #000;
+   padding-bottom: 160px;
+
+}
+.parent {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    grid-template-rows: repeat(11, 1fr);
+    gap: 20px;
+}
+
+.div1 {
+    grid-column: span 2 / span 2;
+    grid-row: span 3 / span 3;
+    background-color: #fff;
+    padding: 30px;
+    min-height: 290px;
+
+}
+.img_menu h1{
+  color: #60A9F0;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  font-size: 40px;
+}
+.div1 h3{
+  font-size: 30px;
+  margin-top: 20px;
+    margin-bottom: 10px;
+  color: #60A9F0;
+}
+.div1 h2{
+  margin-top: 20px;
+    margin-bottom: 10px;
+
+}
+.div1 p{
+      display: block;
+    margin-block-start: 1em;
+    margin-block-end: 1em;
+    margin-inline-start: 0px;
+    margin-inline-end: 0px;
+    unicode-bidi: isolate;
+}
+.div2 {
+    grid-column: span 2 / span 2;
+    grid-row: span 3 / span 3;
+    grid-column-start: 3;
+    padding: 40px;
+
+    background-color: #3366cc;
+}
+.div2 img{
+  width: 100%;
+  height: 200px;
+}
+.div2 h1 {
+color: #fff;
+}
+.div3 {
+  background-color: #3366cc;
+  margin: 10px 0px 0px;
+  padding: 40px;
+  color: #f5f5f5;
+    grid-column: span 3 / span 3;
+    grid-row: span 3 / span 3;
+    grid-row-start: 4;
+}
+.div3 h2 {
+ font-size: 36px;
+ padding-bottom: 14px;
+ color: #fff;
+ margin-top: 20px;
+ margin-bottom: 10px;
+}
+.div3 h4{
+font-family: 'Proxima Bold';
+line-height: 15px;
+color: #60A9F0;
+font-size: 24px;
+}
+.school_media h5{
+  font-size: 15px;
+  display: inline-block;
+padding-top: 15px;
+padding-bottom: 10px;
+}
+span{
+  padding: 9px;
+}
+.div3 p{
+  margin: 0 0 10px;
+  font-size: 16px;
+}
+.div4 {
+  background-color: #f5f5f5;
+  padding: 50px 10px 20px 30px;
+  margin-top: 10px;
+    grid-row: span 3 / span 3;
+    grid-column-start: 4;
+    grid-row-start: 4;
+}
+.div4 h2 {
+font-size:30px;
+padding-bottom: 25px;
+padding-right: 37px;
+}
+.div4 ul{
+  font-size: 15px;
+}
+.div5 {
+  background-color: #f5f5f5;
+  margin: 10px 0px 0px;
+  padding: 25px;
+    grid-row: span 3 / span 3;
+    grid-row-start: 7;
+}
+.div5 h2{
+  padding-bottom: 14px;
+  margin-top: 20px;
+  font-weight: 500;
+  font-size: 30px;
+}
+.div5 p{
+  padding-bottom: 12px;
+}
+.div6 {
+  background-color: #3366cc;
+  margin: 10px 0px 0px;
+  padding: 40px;
+  color: #f5f5f5;
+    grid-column: span 3 / span 3;
+    grid-row: span 3 / span 3;
+    grid-row-start: 7;
+}
+.div6 h2 {
+ font-size: 36px;
+ padding-bottom: 14px;
+ color: #fff;
+ margin-top: 20px;
+ margin-bottom: 10px;
+}
+.div6 h4{
+font-family: 'Proxima Bold';
+line-height: 15px;
+color: #60A9F0;
+font-size: 24px;
+}
+.school_media h5{
+  font-size: 15px;
+  display: inline-block;
+padding-top: 15px;
+padding-bottom: 10px;
+}
+span{
+  padding: 9px;
+}
+.div6 p{
+  margin: 0 0 10px;
+  font-size: 16px;
+}
+.footer {
+
+  text-align: center;
+  padding: 60px 20px;
+  color: white;
+}
+
+.footer p {
+  font-size: 20px;
+  margin-bottom: 30px;
+}
+
+.social-icons {
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+}
+
+.social-icons a {
+  width: 60px;
+  height: 60px;
+  background-color: #3b6edc;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-decoration: none;
+  color: white;
+  font-size: 22px;
+  transition: 0.3s;
+}
+
+.social-icons a:hover {
+  background-color: #000;
+
+}
